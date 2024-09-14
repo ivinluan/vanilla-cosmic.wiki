@@ -1,4 +1,6 @@
 ## September 2024
+- Started Vanilla Cosmic
+- Now available in mod browser for public use.
 - All versions of Cosmic Drill (8 Drills).
 - All versions of mini Cosmic Drill (8 Drills).
 - Cosmic Drill Pro
