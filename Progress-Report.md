@@ -2,10 +2,9 @@
 - Started development for **Vanilla Cosmic**.
 - Now available in **mod browser** for public use.
 - **Drill/s**:
-  - All versions of Cosmic Drill (8 Drills).
-  - All versions of mini Cosmic Drill (8 Drills).
-  - Cosmic Drill Pro
-  - Cosmic Drill Pro Max
+  - Cosmic Drills (10 Drills).
+  - mini Cosmic Drill (8 Drills).
+  - Cosmic Bores (4 Beam Drills).
 - **Language/s**:
   - English (default)
   - Filipino
