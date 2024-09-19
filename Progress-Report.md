@@ -5,6 +5,7 @@
   - Cosmic Drills (10 Drills).
   - mini Cosmic Drills (8 Drills).
   - Cosmic Bores (4 Beam Drills).
+  - Supernova Drill (1 Burst Drill).
 - **Language/s**:
   - English (default)
   - Filipino
