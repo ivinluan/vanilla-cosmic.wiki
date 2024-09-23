@@ -7,6 +7,8 @@
   - Cosmic Bores (4 Beam Drills).
   - 1 Burst Drill.
   - 1 Wall Crafter.
+- **Conveyor/s**:
+  - 3 Conveyors
 - **Language/s**:
   - English (default)
   - Filipino
