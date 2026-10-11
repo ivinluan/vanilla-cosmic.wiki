@@ -1,12 +1,12 @@
 ## October 2026
-- Updated mod version to **v1.6**.
+- Updated mod version to **v1.6**, compatible with [Mindustry v160.7](https://github.com/Anuken/Mindustry/releases/tag/v160.7).
 - Revised in-game descriptions for improved clarity and consistency.
 - Updated Filipino translations.
 - Rebalanced drill statistics to ensure smoother progression and better gameplay balance.
 - Added balancing guidelines to the project documentation.
 
 ## September 2024
-- Started development of **Vanilla Cosmic**.
+- Started development of **Vanilla Cosmic**, initially targeting [Mindustry v146](https://github.com/Anuken/Mindustry/releases/tag/v146).
 - Released the mod publicly through the **Mindustry Mod Browser**.
 - **Drills (24 total):**
   - 10 Cosmic Drills
