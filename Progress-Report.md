@@ -13,7 +13,7 @@
   - 8 Mini Cosmic Drills
   - 4 Cosmic Bores (Beam Drills)
   - 1 Burst Drill
-  - 1 Wall Crafter
+  - 1 Wall Crafter (Sand)
 - **Conveyors (3 total):**
   - 3 Conveyors
 - **Supported Languages:**
