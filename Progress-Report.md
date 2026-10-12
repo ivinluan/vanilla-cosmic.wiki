@@ -2,9 +2,11 @@
 - Updated mod version to **v1.6.0**, compatible with [Mindustry v160.7](https://github.com/Anuken/Mindustry/releases/tag/v160.7).
 - Revised in-game descriptions for improved clarity and consistency.
 - Rebalanced drill statistics to ensure smoother progression and better gameplay balance.
+- Reworked the existing WallCrafter to produce titanium instead of sand.
+- Added three new WallCrafters for thorium, beryllium, and tungsten extraction.
 - Added balancing guidelines to the project documentation.
-- Updated Filipino translations.
-- Updated Github Banner Image
+- Updated English and Filipino translations.
+- Redesigned the GitHub README banner.
 
 ## September 2024
 - Started development of **Vanilla Cosmic**, initially targeting [Mindustry v146](https://github.com/Anuken/Mindustry/releases/tag/v146).
