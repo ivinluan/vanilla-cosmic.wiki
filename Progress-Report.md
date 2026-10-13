@@ -5,6 +5,10 @@
 - Reworked the existing WallCrafter to produce titanium instead of sand.
 - Added three new WallCrafters for thorium, beryllium, and tungsten extraction.
 - Added balancing guidelines to the project documentation.
+- Added a basic Router and Stack Router
+- Added a basic Junction
+- Added a Stack Conveyor
+- Added 2 Bridges
 - Updated English and Filipino translations.
 - Redesigned the GitHub README banner.
 
