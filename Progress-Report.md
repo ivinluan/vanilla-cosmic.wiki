@@ -1,5 +1,5 @@
 ## October 2026
-- Updated mod version to **v1.6.0**, compatible with [Mindustry v160.7](https://github.com/Anuken/Mindustry/releases/tag/v160.7).
+- Updated mod version to **v3.10.16**, compatible with [Mindustry v160.7](https://github.com/Anuken/Mindustry/releases/tag/v160.7).
 - Revised in-game descriptions for improved clarity and consistency.
 - Rebalanced block statistics to ensure smoother progression and better gameplay balance.
 - Rebalanced the health and armor values of existing blocks for improved durability and gameplay balance.
@@ -9,8 +9,12 @@
 - Added a basic Router and Stack Router
 - Added a basic Junction
 - Added a Stack Conveyor
-- Added 2 Bridges
+- Added 2 Item Bridges
 - Added 2 Pumps
+- Added 2 Liquid Bridges
+- Added a basic Liquid Router
+- Added a basic Liquid Junction
+- Added 3 Conduits
 - Updated English and Filipino translations.
 - Redesigned the GitHub README banner.
 
