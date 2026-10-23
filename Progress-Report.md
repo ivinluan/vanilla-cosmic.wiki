@@ -1,5 +1,5 @@
 ## October 2026
-- Updated mod version to **v3.10.19**, compatible with [Mindustry v160.7](https://github.com/Anuken/Mindustry/releases/tag/v160.7).
+- Updated mod version to **v3.10.24**, compatible with [Mindustry v160.7](https://github.com/Anuken/Mindustry/releases/tag/v160.7).
 - Revised in-game descriptions for improved clarity and consistency.
 - Rebalanced block statistics to ensure smoother progression and better gameplay balance.
 - Rebalanced the health and armor values of existing blocks for improved durability and gameplay balance.
@@ -15,8 +15,10 @@
 - Added a basic Liquid Router
 - Added a basic Liquid Junction
 - Added 3 Conduits
-- Added 2 Production Crafters
+- Added 5 Production Crafters
 - Added 3 Walls
+- Separated the Vanilla Cosmic tech tree from the vanilla research trees.
+- Made all Vanilla Cosmic blocks available on both Serpulo and Erekir.
 - Updated English and Filipino translations.
 - Redesigned the GitHub README banner.
 
