@@ -15,7 +15,7 @@
 - Added a basic Liquid Router
 - Added a basic Liquid Junction
 - Added 3 Conduits
-- Added 11 Production Crafters
+- Added 13 Production Crafters
 - Added 3 Walls
 - Separated the Vanilla Cosmic tech tree from the vanilla research trees.
 - Made all Vanilla Cosmic blocks available on both Serpulo and Erekir.
